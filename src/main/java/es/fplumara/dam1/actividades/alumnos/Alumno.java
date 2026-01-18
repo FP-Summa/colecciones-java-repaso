@@ -22,5 +22,15 @@ public class Alumno {
     public String toString() {
         return "Alumno{dni='" + dni + "', nombre='" + nombre + "'}";
     }
+    public boolean equals(Object o) {
+        if (this == o) return true;
+        if (!(o instanceof Alumno)) return false;
+        Alumno alumno = (Alumno) o;
+        return dni.equals(alumno.dni);
+    }
 
+    @Override
+    public int hashCode() {
+        return dni.hashCode();
+    }
 }
